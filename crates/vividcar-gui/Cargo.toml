@@ -1,0 +1,16 @@
+[package]
+name = "vividcar-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "VividCar"
+path = "src/main.rs"
+
+[dependencies]
+vividcar-core = { workspace = true }
+tokio = { workspace = true }
+futures-util = { workspace = true }
+eframe = "0.31"
+rfd = "0.15"

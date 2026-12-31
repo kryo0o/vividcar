@@ -1,0 +1,20 @@
+[package]
+name = "vividcar-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+aes = "0.8"
+base64 = "0.22"
+encoding_rs = "0.8"
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { version = "1", features = ["rt", "sync", "time"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "charset", "http2", "default-tls"] }
+futures-util = { workspace = true }
+
+[dev-dependencies]
+aes = "0.8"
+tokio = { version = "1", features = ["macros", "rt", "rt-multi-thread"] }
